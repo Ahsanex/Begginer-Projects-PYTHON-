@@ -22,22 +22,13 @@ def multi(n1, n2):
     return n1 * n2
 
 def div1(n1, n2):
-    try:
-        return n1 % n2
-    except ZeroDivisionError:
-        print("Please don't enter 0 as divisor.")
+    return n1 % n2
 
 def div2(n1, n2):
-    try:
-        return n1 // n2
-    except ZeroDivisionError:
-        print("Please don't enter 0 as divisor.")
+    return n1 // n2
 
 def div3(n1, n2):
-    try:
-        return (n1 // n2, n1 % n2)
-    except ZeroDivisionError:
-        print("Please don't enter 0 as divisor.")
+    return (n1 // n2, n1 % n2)
 
 def main():
     while True:   # MENU LOOP
@@ -102,6 +93,8 @@ def main():
 
         except ValueError:
             print("Please enter numbers only.")
+        except ZeroDivisionError:
+            print("Please don't enter 0 as divisor.")
         except TypeError:
             print("Invalid value.")
 
